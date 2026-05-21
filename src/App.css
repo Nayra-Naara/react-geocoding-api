@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eafaf1;
+  margin: 0;
+}
+
+.Titulo {
+  text-align: center;
+  padding: 20px 40px;
+  background-color: #cdeedb;
+  display: inline-block;
+  margin: 20px auto 0;
+  border: 2px solid #a7d7bb;
+  border-radius: 8px;
+}
+
+.Info {
+  text-align: center;
+  padding: 20px;
+}
+
+
+input {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  outline: none;
+}
+
+
+button {
+  padding: 8px 12px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+
+button:hover {
+  background-color: #43a047;
+}
+
+
+.Resultado {
+  margin-top: 20px;
+  text-align: center;
+  background-color: white;
+  padding: 18px;
+  width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+}
